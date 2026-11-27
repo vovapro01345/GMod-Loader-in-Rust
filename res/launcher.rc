@@ -1,0 +1,30 @@
+#define IDI_LAUNCHER 101
+
+// Иконка с наименьшим ID, чтобы она стала иконкой приложения
+IDI_LAUNCHER ICON "launcher.ico"
+
+// Имя в свойствах exe (Диспетчер задач, "Свойства -> Подробно")
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x4L
+FILETYPE 0x1L
+{
+    BLOCK "StringFileInfo"
+    {
+        BLOCK "040904B0"
+        {
+            VALUE "CompanyName", "Real_Studio"
+            VALUE "FileDescription", "Garry's Mod by:Real_Studio"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "gmod"
+            VALUE "OriginalFilename", "gmod.exe"
+            VALUE "ProductName", "Garry's Mod by:Real_Studio"
+            VALUE "ProductVersion", "1.0.0.0"
+        }
+    }
+    BLOCK "VarFileInfo"
+    {
+        VALUE "Translation", 0x409, 1200
+    }
+}
